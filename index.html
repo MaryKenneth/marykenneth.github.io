@@ -24,21 +24,31 @@ ul{padding-left:20px} li{margin-bottom:10px}
 <div>
 <h1>Mary Ogbuka Kenneth</h1>
 <div class="role">Multimodal AI researcher, Imperial College London</div>
-<p>I build models that learn from text, audio and video together. My PhD is on recognising humour styles, supervised by Prof. Abbas Edalat. I passed my viva in December 2026 and am completing minor corrections.</p>
-<p>I am open to applied scientist and machine learning research roles in the UK.</p>
+<p>I build models that learn from text, audio and video together. My PhD is on recognising humour styles, which psychology links to wellbeing and mental health, supervised by Prof. Abbas Edalat. I passed my viva in December 2026.</p>
+<p>I am open to applied scientist and machine learning research roles.</p>
 <p><a href="mailto:m.kenneth22@imperial.ac.uk">Email</a> · <a href="https://scholar.google.co.uk/citations?user=4d_AseAAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://github.com/MaryKenneth">GitHub</a> · <a href="https://www.linkedin.com/in/mary-ogbuka-kenneth-3216061b4/">LinkedIn</a></p>
 </div>
 <img src="photo.jpg" alt="Mary Ogbuka Kenneth">
 </header>
 
+<h2>Datasets I created</h2>
+<p><b>MultiHuSE</b> is, to our knowledge, the first English multimodal dataset covering all four humour styles.</p>
+<ul>
+<li>2,407 high-definition videos of 50 actors, including 943 re-performances of the same texts by different actors</li>
+<li>Humour style labels, plus emotion labels reported by the performers for most videos</li>
+<li>I took it from ethics approval and actor recruitment to recording and release</li>
+<li><a href="https://arxiv.org/abs/2609.11322">Paper</a> · <a href="https://sites.google.com/view/laughterai-com/dataset">Access the dataset</a> (academic use)</li>
+</ul>
+<p><b>Humour style text corpus:</b> 1,463 examples covering four humour styles and neutral text.</p>
+
 <h2>What I have built</h2>
 <ul>
-<li><b>MultiHuSE:</b> a dataset of 2,407 videos of 50 actors performing text in different humour styles, with emotion labels for some.</li>
-<li><b>Inverted Asymmetric Fusion:</b> a fix for strong-modality collapse, where combining inputs makes the model's strongest one perform worse than it did alone. The strongest input passes through unchanged, and the weaker ones attend to it.</li>
-<li><b>Humour style text corpus:</b> 1,463 examples covering four humour styles and neutral text.</li>
+<li><b>Inverted Asymmetric Fusion:</b> a fix for strong-modality collapse, where combining inputs makes the model's strongest one perform worse than it did alone. The strongest input passes through unchanged, and the weaker ones attend to it. Also tested on public sarcasm and humour benchmarks (MUStARD, UR-FUNNY).</li>
+<li><b>Explaining the predictions:</b> used LIME and language analysis to study what a humour style classifier relies on and where it fails.</li>
 <li><b>Humour style classifier:</b> a fine-tuned DistilBERT model deployed as a web app (Flask, Docker).</li>
 <li><b>Hybrid RAG pipeline:</b> document question answering with a local Qwen2.5 model, combining keyword (BM25) and vector search.</li>
 </ul>
+
 
 <h2>Industry experience</h2>
 <ul>
